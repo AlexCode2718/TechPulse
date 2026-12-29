@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Обложка: PostgreSQL",
+    "description": "Градиент для статей про БД",
+    "image_path": "/uploads/media/cover-postgres.png"
+  },
+  {
+    "id": 2,
+    "title": "Обложка: React",
+    "description": "Градиент для статей про фронтенд",
+    "image_path": "/uploads/media/cover-react.png"
+  },
+  {
+    "id": 3,
+    "title": "Обложка: Kubernetes",
+    "description": "Градиент для статей про инфраструктуру",
+    "image_path": "/uploads/media/cover-k8s.png"
+  }
+]
